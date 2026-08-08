@@ -1,0 +1,17 @@
+# ROS2编译生成文件，无需上传
+build/
+install/
+log/
+
+# Python缓存文件
+__pycache__/
+*.pyc
+*.pyo
+
+# 压缩包、安装包
+*.zip
+*.rar
+
+# Windows系统垃圾文件
+Thumbs.db
+.DS_Store
